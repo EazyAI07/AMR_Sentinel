@@ -1,0 +1,21 @@
+feature,mean_abs_shap,nice
+pNS,0.13618275674893623,current %NS
+pNS_lag1,0.07493049098294575,%NS 1yr ago
+pNS_lag2,0.019549046367090032,%NS 2yr ago
+pR,0.00749626547729756,current %R
+Species,0.0037795682881106873,pathogen
+Antibiotic,0.0034332347907335063,antibiotic
+Year,0.0026675802720417543,calendar year
+region,0.0023188500145828704,region
+pNS_vel3,0.0018601232907694183,local %NS velocity (3yr)
+g_vel_pNS,0.0013806838950856009,global combo %NS velocity
+logn,0.0013708010921790815,log isolate volume
+mic90,0.0009382772362241267,MIC90 dilution
+g_accel,0.0007820180236975036,global %NS acceleration
+g_wass,0.0005957271767287695,global Wasserstein drift
+mean_log2,0.0005094604552257332,mean log2-MIC
+g_vel_mic,0.00047125913371771954,global MIC-creep velocity
+drug_class,0.00046958199952704284,drug class
+mic_vel3,0.0004641495507343825,local MIC velocity
+mic_lag1,0.00035409083971806065,mean log2-MIC 1yr ago
+mic50,0.00016023469615863287,MIC50 dilution

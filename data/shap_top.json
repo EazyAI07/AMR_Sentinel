@@ -1,0 +1,34 @@
+[
+  {
+    "feature": "pNS",
+    "mean_abs_shap": 0.13618275674893623
+  },
+  {
+    "feature": "pNS_lag1",
+    "mean_abs_shap": 0.07493049098294575
+  },
+  {
+    "feature": "pNS_lag2",
+    "mean_abs_shap": 0.019549046367090032
+  },
+  {
+    "feature": "pR",
+    "mean_abs_shap": 0.00749626547729756
+  },
+  {
+    "feature": "Species",
+    "mean_abs_shap": 0.0037795682881106873
+  },
+  {
+    "feature": "Antibiotic",
+    "mean_abs_shap": 0.0034332347907335063
+  },
+  {
+    "feature": "Year",
+    "mean_abs_shap": 0.0026675802720417543
+  },
+  {
+    "feature": "region",
+    "mean_abs_shap": 0.0023188500145828704
+  }
+]

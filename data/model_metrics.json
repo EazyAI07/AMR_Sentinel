@@ -1,0 +1,16 @@
+{
+  "note": "Temporal hold-out. Train years <=2021, validation 2022, test 2023-2024. Target = next-year proportion non-susceptible per (species x antibiotic x country) cell. Errors reported on the 0-1 proportion scale; percentage-point (pp) values are proportion*100.",
+  "test_mae": 0.040735,
+  "test_mae_pp": 4.07,
+  "test_rmse": 0.065775,
+  "test_rmse_pp": 6.58,
+  "test_r2": 0.9548,
+  "persistence_baseline_mae": 0.045399,
+  "persistence_baseline_mae_pp": 4.54,
+  "linear_trend_baseline_mae": 0.059691,
+  "linear_trend_baseline_mae_pp": 5.97,
+  "improvement_vs_persistence_pct": 10.3,
+  "pi80_coverage": 0.7325,
+  "model": "LightGBM gradient-boosted regressor",
+  "n_forecast_cells_2025": 4859
+}

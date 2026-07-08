@@ -1,0 +1,26 @@
+{
+  "features": [
+    "Year",
+    "pNS",
+    "pR",
+    "pNS_lag1",
+    "pNS_lag2",
+    "pNS_vel3",
+    "mean_log2",
+    "mic50",
+    "mic90",
+    "mic_lag1",
+    "mic_vel3",
+    "logn",
+    "g_vel_pNS",
+    "g_vel_mic",
+    "g_wass",
+    "g_accel"
+  ],
+  "categoricals": [
+    "Species",
+    "Antibiotic",
+    "drug_class",
+    "region"
+  ]
+}
